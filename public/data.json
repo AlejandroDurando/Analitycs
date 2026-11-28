@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T21:53:16.405Z",
+  "lastUpdated": "2026-11-28T20:50:00.987Z",
   "kpis": {
     "bestCodingModel": {
       "name": "N/A",
@@ -348,7 +348,7 @@
     }
   },
   "geminiAnalysis": {
-    "trends": "Hubo un error al generar el análisis con Gemini hoy. Revisa los logs de la Action.",
-    "recommendations": "Error al generar recomendaciones."
+    "trends": "El mercado muestra un ritmo acelerado con 31 nuevos modelos esta semana. OpenAI consolida un dominio rotundo en generación visual gracias a la familia GPT Image 2.5 (Sunburst y Flare ocupando la cima), estableciendo un nuevo estándar en fidelidad gráfica multimodal. Por su parte, la ausencia de métricas concluyentes en programación refleja una pausa técnica en benchmarking de desarrollo. Mientras tanto, Anthropic refuerza la frontera de eficiencia operativa con Claude Haiku 5.5, que combina velocidad extrema (236 t/s) y bajo coste ($0.2), ratificando la bifurcación del mercado entre modelos de frontera hiperespecializados y motores ligeros ultraoptimizados.",
+    "recommendations": "Programación: Mantenga temporalmente las soluciones consolidadas de la industria (como Claude 3.5 Sonnet o GPT-4o) hasta que se actualicen las tablas comparativas de código.\nImagen: Adopte GPT Image 2.5 Sunburst (max) de OpenAI como la opción prioritaria para flujos creativos que demanden la mayor calidad y precisión visual.\nCalidad-Precio: Integre Claude Haiku 5.5 (Max) de Anthropic en tareas de alta concurrencia; su ratio de velocidad, rendimiento y coste mínimo resulta imbatible hoy."
   }
 }
