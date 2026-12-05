@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:26:19.882Z",
+  "lastUpdated": "2026-12-05T21:13:59.502Z",
   "kpis": {
     "bestCodingModel": {
       "name": "N/A",
@@ -348,7 +348,7 @@
     }
   },
   "geminiAnalysis": {
-    "trends": "OpenAI consolida su dominio en la generación multimodal visual gracias al liderazgo de la serie GPT Image 2.5 (Sunburst y Flare), estableciendo nuevos estándares de fidelidad. Paralelamente, Anthropic afianza su posición en eficiencia operativa con Claude Haiku 5.5 (Max), combinando una velocidad sobresaliente (236) y un coste ultra competitivo ($0.2). La llegada de 31 nuevos modelos esta semana confirma la acelerada carrera hacia la especialización de nicho y la optimización de costes de inferencia en el mercado fundacional.",
-    "recommendations": "Programación: Ante la falta de registros concluyentes hoy, mantén referentes estables como Claude 3.5 Sonnet o GPT-4o para flujos de desarrollo.\nImagen: Opta por GPT Image 2.5 Sunburst (max) de OpenAI para proyectos que exijan la mayor calidad visual del mercado.\nCalidad-Precio: Implementa Claude Haiku 5.5 (Max) de Anthropic en tareas masivas que requieran latencia mínima con un coste operativo reducido."
+    "trends": "El mercado acelera su ritmo con 31 nuevos modelos registrados esta semana. OpenAI consolida un dominio indiscutible en la generación de imágenes con la serie GPT Image 2.5 (Sunburst y Flare a la cabeza), estableciendo nuevos techos de calidad visual. Por su parte, Anthropic refuerza el segmento de eficiencia extrema con Claude Haiku 5.5, que ofrece una velocidad sobresaliente (236) a coste reducido ($0.2). La falta de datos actualizados en programación refleja una transición hacia la reevaluación de benchmarks ante la rápida oleada de nuevos lanzamientos.",
+    "recommendations": "Programación: Pausar migraciones críticas y evaluar los 31 nuevos modelos conforme se estabilicen sus métricas de código.\nImagen: Elegir GPT Image 2.5 Sunburst (max) de OpenAI como el estándar superior indiscutible en fidelidad visual.\nCalidad-Precio: Implementar Claude Haiku 5.5 (Max) para producción a gran escala que demande máxima velocidad y mínimo coste por token."
   }
 }
