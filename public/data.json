@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T06:29:48.080Z",
+  "lastUpdated": "2026-12-12T06:27:02.585Z",
   "kpis": {
     "bestCodingModel": {
       "name": "N/A",
@@ -348,7 +348,7 @@
     }
   },
   "geminiAnalysis": {
-    "trends": "OpenAI consolida un dominio indiscutible en la generación visual con su familia GPT Image 2.5 (Sunburst y Flare liderando con más de 1200 puntos), marcando la pauta técnica en multimodalidad. Se observa una agresiva actividad competitiva con 31 nuevos modelos registrados esta semana. Mientras tanto, Anthropic lidera el terreno de la eficiencia operativa con Claude Haiku 5.5, ofreciendo un excelente equilibrio de 236 tokens/s a un coste mínimo ($0.2). La falta de datos consolidados en programación refleja una fase de reevaluación competitiva en benchmarks de desarrollo.",
-    "recommendations": "Programación: Ante la ausencia de métricas activas en la tabla, se recomienda mantener soluciones consolidadas de mercado o evaluar Claude Haiku 5.5 para tareas rutinarias.\nImagen: GPT Image 2.5 Sunburst (max) de OpenAI es la recomendación prioritaria para proyectos que exijan la mayor fidelidad y calidad gráfica.\nCalidad-Precio: Claude Haiku 5.5 (Max) de Anthropic es la opción definitiva para escalado en producción por su sobresaliente velocidad y coste de solo $0.2."
+    "trends": "El mercado muestra un dominio rotundo de OpenAI en la generación visual, copando el podio con su familia GPT Image 2.5, liderada por Sunburst. Mientras la categoría de programación no registra métricas consolidadas en este corte, Anthropic se posiciona con fuerza en la capa de eficiencia gracias a Claude Haiku 5.5 (Max), que ofrece un rendimiento sobresaliente a un coste mínimo ($0.20) y alta velocidad (236 tokens/s). El lanzamiento de 31 nuevos modelos esta semana evidencia un ecosistema altamente competitivo, donde la batalla actual se concentra en el refinamiento multimodal y la optimización de costes operativos.",
+    "recommendations": "Programación: Ante la ausencia de datos consolidados hoy, se aconseja mantener modelos fiables de referencia como Claude 3.5 Sonnet o GPT-4o.\nImagen: GPT Image 2.5 Sunburst (max) de OpenAI se consolida como la opción definitiva para máxima fidelidad y calidad visual.\nCalidad-Precio: Claude Haiku 5.5 (Max) de Anthropic es la elección indiscutible para despliegues masivos que exigen alta velocidad a coste ultra bajo."
   }
 }
