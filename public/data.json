@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T04:18:47.613Z",
+  "lastUpdated": "2026-12-15T10:42:33.897Z",
   "kpis": {
     "bestCodingModel": {
       "name": "N/A",
@@ -348,7 +348,7 @@
     }
   },
   "geminiAnalysis": {
-    "trends": "El ecosistema muestra un dinamismo notable con 31 nuevos modelos evaluados esta semana. OpenAI consolida un dominio indiscutible en la generación visual con su familia GPT Image 2.5, liderada por Sunburst (1223 puntos) y Flare, elevando el estándar de fidelidad gráfica. En términos de eficiencia, Anthropic lidera la relación calidad-precio con Claude Haiku 5.5 (Max), ofreciendo un rendimiento sobresaliente a un coste marginal de $0.2 y alta velocidad. La ausencia de registros recientes en programación refleja un compás de espera en benchmarks de código, concentrándose la innovación actual en capacidades multimodales y reducción de costes de inferencia.",
-    "recommendations": "• Programación: Mantenga sus modelos de referencia consolidados a la espera de nuevos registros y evaluaciones competitivas.\n• Imagen: Implemente GPT Image 2.5 Sunburst (max) como el estándar óptimo para flujos de trabajo que demanden máxima fidelidad visual.\n• Calidad-Precio: Escale sus despliegues con Claude Haiku 5.5 (Max) para maximizar la velocidad y reducir al mínimo el coste operativo por token."
+    "trends": "El ecosistema acelera su ritmo con 31 nuevos modelos esta semana, reflejando una intensa presión competitiva. OpenAI consolida un dominio contundente en la generación visual con su suite GPT Image 2.5, liderada por Sunburst y Flare, fijando el nuevo estándar de calidad en imagen. Por su parte, Anthropic asegura el segmento de alta eficiencia con Claude Haiku 5.5, combinando gran velocidad y costo mínimo. La ausencia temporal de datos concluyentes en programación sugiere una pausa técnica o recalibración en los benchmarks ante la llegada masiva de nuevas opciones.",
+    "recommendations": "Programación: Mantener cautela y apoyarse en modelos estándar consolidados mientras se estabilizan las métricas de la categoría.\nImagen: Desplegar GPT Image 2.5 Sunburst (max) de OpenAI para flujos de trabajo que exijan la máxima fidelidad y calidad visual disponible.\nCalidad-Precio: Integrar Claude Haiku 5.5 de Anthropic para cargas de trabajo de alto volumen, gracias a su inmejorable latencia y bajo costo operativo."
   }
 }
