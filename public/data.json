@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T19:28:08.037Z",
+  "lastUpdated": "2026-12-25T19:15:25.485Z",
   "kpis": {
     "bestCodingModel": {
       "name": "N/A",
@@ -348,7 +348,7 @@
     }
   },
   "geminiAnalysis": {
-    "trends": "Hubo un error al generar el análisis con Gemini hoy. Revisa los logs de la Action.",
-    "recommendations": "Error al generar recomendaciones."
+    "trends": "El mercado muestra un dinamismo notable con 31 nuevos modelos registrados esta semana. OpenAI afianza un dominio contundente en generación de imágenes con la serie GPT Image 2.5, donde la variante Sunburst (max) lidera con 1223 puntos. Por su parte, Anthropic destaca en eficiencia operativa: Claude Haiku 5.5 (Max) se posiciona como el referente indiscutible en relación calidad-precio ($0.2 y 236 de velocidad). La falta de datos registrados hoy en programación sugiere una transición metodológica en benchmarks ante la rápida saturación de nuevos lanzamientos.",
+    "recommendations": "Programación: Sin métricas activas hoy; mantenga temporalmente modelos de referencia consolidados en sus flujos de trabajo.\nImagen: GPT Image 2.5 Sunburst (OpenAI) es la mejor elección para proyectos que requieran máxima fidelidad visual.\nCalidad-Precio: Implemente Claude Haiku 5.5 (Anthropic) para cargas intensivas que exijan alta velocidad y costes mínimos."
   }
 }
